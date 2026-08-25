@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社タカヤナギ Webサイトリニューアル提案書</title>
+    <style>
+        /* 全体のスタイル設定 */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1300px; /* 全体のコンテナ幅を拡張 */
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        /* ヘッダー部分 */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* 画像ギャラリー部分（全体を大きく修正） */
+        .image-gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            align-items: center;
+            max-width: 1100px; /* 画像の最大幅を拡大 */
+            margin: 0 auto 60px auto;
+        }
+
+        .proposal-img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12); /* 影を少し強めてリッチに */
+            background-color: #f9f9f9;
+        }
+
+        /* 共通セクションスタイル */
+        .comparison-section {
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 2px dashed #ccc;
+        }
+
+        .comparison-title {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 30px;
+            color: #1a1a1a;
+        }
+
+        /* 1. PC版ビューワー（上下表示）用スタイル */
+        .split-container-pc { 
+            display: flex; 
+            flex-direction: column; 
+            width: 100%; 
+            gap: 30px; 
+        }
+        
+        .split-box-pc { 
+            display: flex; 
+            flex-direction: column; 
+            width: 100%; 
+            height: 75vh; 
+            min-height: 550px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+        }
+        
+        .header-label { 
+            background-color: #555; 
+            color: #fff; 
+            padding: 12px; 
+            text-align: center; 
+            font-size: 15px; 
+            font-weight: bold; 
+            z-index: 10; 
+            letter-spacing: 1px; 
+            flex-shrink: 0;
+        }
+        
+        .header-label.new { 
+            background-color: #004098; 
+        }
+
+        .pc-iframe-wrapper {
+            position: relative;
+            width: 100%;
+            flex-grow: 1;
+            overflow: auto;
+            background-color: #fff;
+        }
+
+        .pc-iframe-wrapper iframe {
+            width: 1200px; 
+            height: 100%;
+            border: none;
+            background-color: #fff;
+            display: block;
+        }
+
+        /* 2. スマホ版ビューワー（左右表示・スマホフレーム風）用スタイル */
+        .split-container-mobile {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+
+        .mobile-viewer-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .mobile-frame {
+            width: 390px;
+            height: 750px;
+            border: 12px solid #333;
+            border-radius: 36px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            overflow: hidden;
+            background-color: #fff;
+            position: relative;
+        }
+
+        .mobile-frame iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: #fff;
+        }
+
+        /* フッター */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- ヘッダー -->
+        <header>
+            <h1>株式会社タカヤナギ</h1>
+            <p class="subtitle">Webサイトリニューアル提案書</p>
+        </header>
+
+        <!-- 画像ギャラリー (1〜8枚目：大きく表示) -->
+        <div class="image-gallery">
+            <img src="https://i.imgur.com/g7HCXf6.png" alt="提案書 1枚目" class="proposal-img">
+            <img src="https://i.imgur.com/1FweFIY.png" alt="提案書 2枚目" class="proposal-img">
+            <img src="https://i.imgur.com/i1TFiLM.png" alt="提案書 3枚目" class="proposal-img">
+            <img src="https://i.imgur.com/vAtxJlP.png" alt="提案書 4枚目" class="proposal-img">
+            <img src="https://i.imgur.com/0lYF1sW.png" alt="提案書 5枚目" class="proposal-img">
+            <img src="https://i.imgur.com/9cbCGat.png" alt="提案書 6枚目" class="proposal-img">
+            <img src="https://i.imgur.com/XviXjTH.png" alt="提案書 7枚目" class="proposal-img">
+            <img src="https://i.imgur.com/4xlcoWR.png" alt="提案書 8枚目" class="proposal-img">
+        </div>
+
+        <!-- 1. 新旧サイト比較ビューワー（PC版・上下表示） -->
+        <div class="comparison-section">
+            <h2 class="comparison-title">新旧サイト比較ビューワー（PC版）</h2>
+            <div class="split-container-pc">
+                <!-- 上側：現在のサイト（PC版） -->
+                <div class="split-box-pc">
+                    <div class="header-label">【旧】現在のサイト (k-takayanagi.co.jp - PC版)</div>
+                    <div class="pc-iframe-wrapper">
+                        <iframe src="https://www.k-takayanagi.co.jp/index.html"></iframe>
+                    </div>
+                </div>
+
+                <!-- 下側：新しいサイト（PC版リニューアル案） -->
+                <div class="split-box-pc">
+                    <div class="header-label new">【新】リニューアル案 (PC版)</div>
+                    <div class="pc-iframe-wrapper">
+                        <iframe id="new-site-frame-pc"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. スマホ版比較ビューワー（左右表示・スマホサイズ） -->
+        <div class="comparison-section">
+            <h2 class="comparison-title">新旧サイト比較ビューワー（スマホ版）</h2>
+            <div class="split-container-mobile">
+                <!-- 左側：旧サイト スマホ版 -->
+                <div class="mobile-viewer-wrapper">
+                    <div class="header-label" style="width: 390px; border-top-left-radius: 6px; border-top-right-radius: 6px; margin-bottom: 0;">【旧】現在のサイト (スマホ版)</div>
+                    <div class="mobile-frame" style="border-top-left-radius: 0; border-top-right-radius: 0; border-top: none;">
+                        <iframe src="https://www.k-takayanagi.co.jp/index.html"></iframe>
+                    </div>
+                </div>
+
+                <!-- 右側：新サイト スマホ版 -->
+                <div class="mobile-viewer-wrapper">
+                    <div class="header-label new" style="width: 390px; border-top-left-radius: 6px; border-top-right-radius: 6px; margin-bottom: 0;">【新】リニューアル案 (スマホ版)</div>
+                    <div class="mobile-frame" style="border-top-left-radius: 0; border-top-right-radius: 0; border-top: none;">
+                        <iframe id="new-site-frame-mobile"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 画像ギャラリー (9〜10枚目：大きく表示して終了) -->
+        <div class="comparison-section">
+            <div class="image-gallery" style="margin-top: 40px; margin-bottom: 0;">
+                <img src="https://i.imgur.com/cnmGxdn.png" alt="提案書 9枚目" class="proposal-img">
+                <img src="https://i.imgur.com/FXGD14o.png" alt="提案書 10枚目" class="proposal-img">
+            </div>
+        </div>
+
+        <!-- フッター -->
+        <footer>
+            <p>&copy; Proposal Document</p>
+        </footer>
+    </div>
+
+    <!-- 提案サイトHTMLを各iframeに流し込むスクリプト -->
+    <script>
+        const newSiteHTML = `
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社タカヤナギ (サンプル)</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif; color: #333; line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; height: auto; }
+
+        :root {
+            --primary-blue: #004098;
+            --dark-blue: #0b2244;
+            --bg-light: #f5f8fc;
+        }
+
+        header { display: flex; justify-content: space-between; align-items: center; padding: 0 40px; height: 80px; background-color: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .logo { display: flex; align-items: center; font-size: 20px; font-weight: bold; color: var(--primary-blue); }
+        .logo span { font-size: 12px; display: block; color: #666; font-weight: normal; }
+        nav ul { display: flex; gap: 30px; font-weight: bold; font-size: 14px; }
+        nav ul li a:hover { color: var(--primary-blue); }
+        .header-actions { display: flex; align-items: center; height: 100%; }
+        .btn-recruit-header { background-color: var(--primary-blue); color: #fff; padding: 0 30px; height: 100%; display: flex; align-items: center; font-weight: bold; }
+        
+        .sticky-contact { position: fixed; right: 0; top: 80px; background-color: var(--dark-blue); color: #fff; width: 80px; height: 80px; display: flex; flex-direction: column; justify-content: center; align-items: center; font-size: 12px; z-index: 100; cursor: pointer; }
+
+        .hero { position: relative; height: 600px; background: url('https://picsum.photos/id/1076/1920/1080') center/cover no-repeat; display: flex; align-items: center; padding: 0 10%; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.3); }
+        .hero-content { position: relative; color: #fff; z-index: 1; }
+        .hero h1 { font-size: 48px; line-height: 1.4; margin-bottom: 30px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 18px; margin-bottom: 40px; }
+        .hero-buttons { display: flex; gap: 20px; }
+        .btn { padding: 15px 40px; border-radius: 30px; font-weight: bold; text-align: center; display: inline-block; cursor: pointer; transition: 0.3s; }
+        .btn-primary { background-color: var(--primary-blue); color: #fff; border: 2px solid var(--primary-blue); }
+        .btn-outline { background-color: transparent; color: #fff; border: 2px solid #fff; }
+        .btn:hover { opacity: 0.8; }
+
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; font-size: 32px; margin-bottom: 50px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 40px; height: 3px; background-color: var(--primary-blue); margin: 20px auto 0; }
+
+        .business-grid { display: flex; gap: 20px; justify-content: space-between; }
+        .business-card { flex: 1; position: relative; height: 300px; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px; color: #fff; text-align: center; background-size: cover; background-position: center; }
+        .business-card::before { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; background: linear-gradient(transparent, rgba(0,0,0,0.8)); z-index: 1; }
+        .business-card h3, .business-card .icon { position: relative; z-index: 2; }
+        .business-card .icon { font-size: 30px; margin-bottom: 10px; }
+
+        .safety { background-color: var(--bg-light); }
+        .safety-content { display: flex; gap: 50px; align-items: center; }
+        .safety-image { flex: 1; border-radius: 8px; overflow: hidden; }
+        .safety-text { flex: 1; }
+        .safety-text h3 { font-size: 24px; margin-bottom: 20px; }
+        .safety-features { display: flex; gap: 20px; margin-top: 30px; }
+        .feature-item { text-align: center; background: #fff; padding: 20px; border-radius: 8px; flex: 1; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+
+        .recruit-grid { display: flex; gap: 20px; }
+        .recruit-card { flex: 1; position: relative; cursor: pointer; }
+        .recruit-card img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px 8px 0 0; }
+        .recruit-card .title { background-color: var(--dark-blue); color: #fff; text-align: center; padding: 15px; font-weight: bold; border-radius: 0 0 8px 8px; }
+
+        .cta-banner { background: url('https://picsum.photos/id/175/1920/400') center/cover no-repeat; padding: 60px 20px; text-align: center; position: relative; color: #fff; }
+        .cta-banner::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,64,152,0.8); }
+        .cta-banner h2 { position: relative; z-index: 1; font-size: 28px; }
+
+        footer { background-color: var(--dark-blue); color: #fff; padding: 60px 10% 20px; }
+        .footer-content { display: flex; justify-content: space-between; margin-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 40px; }
+        .footer-info h2 { font-size: 24px; margin-bottom: 15px; }
+        .footer-info p { font-size: 14px; margin-bottom: 5px; color: #ccc; }
+        .footer-links ul { display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+        .copyright { text-align: center; font-size: 12px; color: #888; }
+
+        @media (max-width: 768px) {
+            header { padding: 0 20px; height: 60px; }
+            .logo { font-size: 16px; }
+            nav { display: none; }
+            .header-actions { display: none; }
+            .sticky-contact { top: 60px; width: 60px; height: 60px; font-size: 10px; }
+            .hero { height: 450px; padding: 0 20px; }
+            .hero h1 { font-size: 28px; margin-bottom: 20px; }
+            .hero p { font-size: 14px; margin-bottom: 30px; }
+            .hero-buttons { flex-direction: column; gap: 10px; }
+            .btn { width: 100%; padding: 12px 20px; }
+            section { padding: 50px 20px; }
+            .section-title { font-size: 24px; margin-bottom: 30px; }
+            .business-grid { flex-direction: column; }
+            .business-card { height: 220px; }
+            .safety-content { flex-direction: column; gap: 30px; }
+            .safety-features { flex-direction: column; gap: 10px; }
+            .recruit-grid { flex-direction: column; }
+            .cta-banner h2 { font-size: 20px; }
+            footer { padding: 40px 20px 20px; }
+            .footer-content { flex-direction: column; gap: 30px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div>
+                <i>TT</i> 株式会社タカヤナギ<br>
+                <span>Takayanagi Co., Ltd.</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">ホーム</a></li>
+                <li><a href="#">事業内容</a></li>
+                <li><a href="#">実績紹介</a></li>
+                <li><a href="#">会社概要</a></li>
+                <li><a href="#">お知らせ</a></li>
+                <li><a href="#">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="#" class="btn-recruit-header">採用情報</a>
+        </div>
+    </header>
+
+    <div class="sticky-contact">
+        <span>✉️</span>
+        <span>お問い合わせ</span>
+    </div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>室蘭から、世界へ。<br>確かな技術と自由な発想で、<br>社会インフラを支える。</h1>
+                <p>大型鉄鋼構造物・海洋構造物・橋梁製品のプロフェッショナル集団。</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">採用情報を見る</a>
+                    <a href="#" class="btn btn-outline">お問い合わせ</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="business">
+            <h2 class="section-title">事業内容</h2>
+            <div class="business-grid">
+                <div class="business-card" style="background-image: url('https://picsum.photos/id/1075/400/300');">
+                    <div class="icon">📦</div>
+                    <h3>ハッチカバー</h3>
+                </div>
+                <div class="business-card" style="background-image: url('https://picsum.photos/id/212/400/300');">
+                    <div class="icon">🏗️</div>
+                    <h3>海洋構造</h3>
+                </div>
+                <div class="business-card" style="background-image: url('https://picsum.photos/id/122/400/300');">
+                    <div class="icon">🌉</div>
+                    <h3>橋梁製品</h3>
+                </div>
+                <div class="business-card" style="background-image: url('https://picsum.photos/id/111/400/300');">
+                    <div class="icon">🚢</div>
+                    <h3>海上運輸</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="safety">
+            <h2 class="section-title">安心・安全への取り組み</h2>
+            <div class="safety-content">
+                <div class="safety-image">
+                    <img src="https://picsum.photos/id/504/800/600" alt="安全への取り組み">
+                </div>
+                <div class="safety-text">
+                    <h3>「安全第一」を徹底。<br>従業員の健康と幸せを最優先します。</h3>
+                    <p>大型鉄鋼構造物海洋構造物・橋梁製品のプロフェッショナル集団として、「安全第一」を徹底。従業員の健康と幸せを最優先し、安全な職場環境にて、従業員の健康を守り続けます。</p>
+                    <div class="safety-features">
+                        <div class="feature-item"><div>⛑️</div><p>KY活動</p></div>
+                        <div class="feature-item"><div>📋</div><p>認証</p></div>
+                        <div class="feature-item"><div>❤️</div><p>健康管理</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="recruit">
+            <h2 class="section-title">採用情報</h2>
+            <div class="recruit-grid">
+                <div class="recruit-card">
+                    <img src="https://picsum.photos/id/447/600/400" alt="先輩社員の声">
+                    <div class="title">先輩社員の声</div>
+                </div>
+                <div class="recruit-card">
+                    <img src="https://picsum.photos/id/318/600/400" alt="タカヤナギで働く">
+                    <div class="title">タカヤナギで働く</div>
+                </div>
+                <div class="recruit-card">
+                    <img src="https://picsum.photos/id/534/600/400" alt="募集職種">
+                    <div class="title">募集職種</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <h2>共に未来を創る仲間を募集しています。</h2>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h2><i>TT</i> 株式会社タカヤナギ</h2>
+                <p>〒051-0031 北海道室蘭市築地町123-1</p>
+                <p>TEL: 0143-XX-XXXX</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#">プライバシーポリシー</a></li>
+                    <li><a href="#">サイトマップ</a></li>
+                    <li><a href="#">採用ページ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">&copy; Takayanagi Co., Ltd.</div>
+    </footer>
+</body>
+</html>
+        `;
+
+        // PC版リニューアル案を描画
+        const framePc = document.getElementById('new-site-frame-pc');
+        framePc.contentWindow.document.open();
+        framePc.contentWindow.document.write(newSiteHTML);
+        framePc.contentWindow.document.close();
+
+        // スマホ版リニューアル案を描画
+        const frameMobile = document.getElementById('new-site-frame-mobile');
+        frameMobile.contentWindow.document.open();
+        frameMobile.contentWindow.document.write(newSiteHTML);
+        frameMobile.contentWindow.document.close();
+    </script>
+</body>
+</html>
